@@ -16,7 +16,7 @@ This experiment seeks to discover how a user’s demographic can affect their pa
 In conclusion, we seek to find some answer to the question; is there a relation between patience with faulty technology and user demographics? And if we have time- what bugs cause the most frustration? By exploring this question through our false-survey experiment, we hope to discover how one’s identity can impact how they interact with technology, seeking to find the issues we must keep in mind when designing for one group or another. 
 
 
-References
+### References
 Ferreri, Nina, and Christopher B. Mayhorn. “Examining frustration and performance when priming user expectations and providing a technology malfunction.” Proceedings of the Human Factors and Ergonomics Society Annual Meeting, vol. 64, no. 1, Dec. 2020, pp. 1846–1850, https://doi.org/10.1177/1071181320641444.
 Ceaparu, Irina, et al. “Determining causes and severity of end-user frustration.” International Journal of Human-Computer Interaction, vol. 17, no. 3, Sept. 2004, pp. 333–356, https://doi.org/10.1207/s15327590ijhc1703_3.
 Schrader, Claudia, and Ulrike Nett. “The perception of control as a predictor of emotional trends during gameplay.” Learning and Instruction, vol. 54, Apr. 2018, pp. 62–72, https://doi.org/10.1016/j.learninstruc.2017.08.002. 
