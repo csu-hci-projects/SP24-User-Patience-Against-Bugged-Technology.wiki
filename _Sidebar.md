@@ -1,3 +1,5 @@
+## [Home](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Home)
+
 ### Deliverables
 * [Proposal](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Proposal)
 ### Design 
