@@ -5,4 +5,4 @@
 ### Design 
 * [UI Design](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/UI) 
 ### Code References 
-* [Python Desktop Apps]
+* [Python Desktop Apps](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Desktop_Apps)
