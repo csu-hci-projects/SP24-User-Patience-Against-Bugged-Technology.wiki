@@ -1,8 +1,8 @@
-## [Home](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Home)
+### [Home](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Home)
 
-### Deliverables
+#### Deliverables
 * [Proposal](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Proposal)
-### Design 
+#### Design 
 * [UI Design](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/UI) 
-### Code References 
+#### Code References 
 * [Python Desktop Apps](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Desktop_Apps)
