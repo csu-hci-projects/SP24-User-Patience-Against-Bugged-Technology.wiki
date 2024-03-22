@@ -14,4 +14,4 @@ For `local_html`, use:
 `https://www.cs.colostate.edu:4444/~eid/filename.php`
 #### Extra Info
 * The `public_html` folder can be viewed by anyone with an internet connection, while the `local_html` folder can only be viewed on CSU wifi. 
-* **RI NOTE**: Since I don't know how to link my CS account and Github, and I don't think I can, a manual release of any code updates would have to be uploaded onto my account for the website hosting the project to change. What this means is that **changes published to the main GitHub branch will not automatically update the release**. You can, however, see the changes you are making by opening the php file you are working on on a browser, via "File>Open With>". 
+* _**RI NOTE**: Since I don't know how to link my CS account and Github, and I don't think I can, a manual release of any code updates would have to be uploaded onto my account for the website hosting the project to change. What this means is that **changes published to the main GitHub branch will not automatically update the release**. You can, however, see the changes you are making by opening the php file you are working on on a browser, via "File>Open With>". _
