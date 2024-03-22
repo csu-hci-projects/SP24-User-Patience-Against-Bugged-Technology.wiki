@@ -17,5 +17,5 @@ For `local_html`, use:
 #### Extra Info
 * The `public_html` folder can be viewed by anyone with an internet connection, while the `local_html` folder can only be viewed on CSU wifi. 
 * _RI NOTE: Since I don't know how to link my CS account and Github, and I don't think I can, a manual release of any code updates would have to be uploaded onto my account for the website hosting the project to change. What this means is that **changes published to the main GitHub branch will not automatically update the release**. You can, however, see the changes you are making by opening the php file you are working on on a browser, via "File>Open With>"._
-> * _You can also make your own release on your own CS account if you want to really test it out! Just make sure the permissions are correct- 711 for directories, and 744 for files
+> * _You can also make your own release on your own CS account if you want to really test it out! Just make sure the permissions are correct- 711 for directories, and 744 for files_
 * The current official release of this project is hosted at https://www.cs.colostate.edu/~ri1223/cs464/main.php
