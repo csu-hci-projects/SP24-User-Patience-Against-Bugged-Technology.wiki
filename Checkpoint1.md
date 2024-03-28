@@ -1,6 +1,5 @@
 ## Checkpoint 1 Deliverables: 
 
-***
 
 #### Introduction
 
