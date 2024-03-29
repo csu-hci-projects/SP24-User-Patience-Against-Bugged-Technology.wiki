@@ -33,5 +33,39 @@ After recruiting the participants each participant was asked to come to a sessio
 ### Prototype Video
 
 https://youtu.be/VPhXntGjNv0
+ 
+***
+### README Contents
+> #### Checkpoint 1
+> #### User Patience Against Bugged Technology in a Suvey Format
+> By: Ri Nabbefeld, Tegan Wall, and Mari Lake 
+
+> #### What each member has done so far:
+> ##### Mari
+> Mari coded the entire functionality of the first page of our survey for demographics, as well as helping with the Github wiki. She also filmed and narrarated the video of our prototype and posted it to Youtube for this submission! 
+> ##### Tegan 
+> Tegan wrote the vast majority of our paper for this checkpoint, including the introduction, the methodology, and 3 of our 5 Related Works summaries! She also took care of the CHI Latex Formatting and PDF creation for the in-progress paper. 
+> ##### Ri
+> Ri lead the direction of our project, coded the base of our website, and hosted the publishing of our current release. She also handled the formatting for the web application, updated our GitHub wiki, wrote the last 2 of the Related Works summaries, and compiled our submission. 
+
+> #### Future Distribution of Work: 
+> ##### Mari
+> * Start working on the bug fuctionality for the False Survey
+> * Help with False Survey Page creation
+> * Help with question generation
+> * Help with documentation/planning on the wiki
+> ##### Tegan
+> * Help with the coding of the False Survey pages
+> * Continue to lead formatting for the Paper
+> * Help with question generation
+> * Work on the paper 
+> ##### Ri 
+> * Continue to plan/coordinate the team on goals and product progress
+> * Create the False Survey pages
+> * Help with question generation
+> * Work on the paper 
+
+> #### Meetings
+> We have been meeting after class on Tuesday/Thursdays, and have been communicating daily in our groupchat about our plans, pull requests, and project timeline. 
 ***
 ## Feedback
