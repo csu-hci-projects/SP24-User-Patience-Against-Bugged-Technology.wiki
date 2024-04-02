@@ -32,8 +32,7 @@ Jump to:
 | ------------- | ------------- | ------------- | ------------- | --- |
 | False Survey | What month were you born in? | MC | Jan, Fed, Mar, Apr, etc | 1 |
 | False Survey | Do you know your zodiac? | MC | yes, no | 1 |
-| False Survey | If you do know your zodiac, what is it? | MC | I don’t know my zodiac, virgo, capricorn, cancer, libra, pisces, 
-Taurus, aries, gemini, leo, sagittarius, scorpio, aquarius | 1 |
+| False Survey | If you do know your zodiac, what is it? | MC | I don’t know my zodiac, virgo, capricorn, cancer, libra, pisces, Taurus, aries, gemini, leo, sagittarius, scorpio, aquarius | 1 |
 | False Survey | Do you feel connected to your zodiac sign? | MC | I don’t know anything about my zodiac, not really, somewhat, yes | 1 | 
 | False Survey | Have you ever read horoscopes? | MC | yes, no | 1 | 
 | False Survey | Do you feel like any horoscope you may have read was accurate? | MC | I’ve never read my horoscope, no, yes | 1 |
