@@ -29,46 +29,46 @@ Jump to:
 
 #### Questions
 ##### Page 1
-| Question Type | Question | Answer Type | Answer Options | Page Number |
-| ------------- | ------------- | ------------- | ------------- | --- |
-| False Survey | Do you use social media? | MC | Yes, no | 1 |
-| False Survey | When you sleep, do you run hot or run cold? | MC | Hot, Cold | 1 |
-| False Survey | Do you prefer waking up early or going to sleep late? | ... | ... | 1 |
-| False Survey | How conscientiousness are you about your diet? | ... | ... | 1 |
-| False Survey | How often do you make an effort to exercise? | ... | ... | 1 |
-| False Survey | Do you go to therapy? | MC | Yes, no | 1 |
-| False Survey | When you get sick, do you take sick days? | MC | Always, never, sometimes | 1 |
-| False Survey | Do you regularly go to the dentist? | MC | yes, no | 1 |
-| False Survey | Do you regularly see a general care doctor? | MC | yes, no | 1 |
-| False Survey | Do you ever eat dessert for breakfast? | MC | All the time, sometimes, never | 1 |
+| Question Type | Question | Answer Type | Answer Options | 
+| ------------- | ------------- | ------------- | ------------- | 
+| False Survey | Do you use social media? | MC | Yes, no |
+| False Survey | When you sleep, do you run hot or run cold? | MC | Hot, Cold |
+| False Survey | Do you prefer waking up early or going to sleep late? | ... | ... | 
+| False Survey | How conscientiousness are you about your diet? | ... | ... | 
+| False Survey | How often do you make an effort to exercise? | ... | ... |
+| False Survey | Do you go to therapy? | MC | Yes, no |
+| False Survey | When you get sick, do you take sick days? | MC | Always, never, sometimes |
+| False Survey | Do you regularly go to the dentist? | MC | yes, no |
+| False Survey | Do you regularly see a general care doctor? | MC | yes, no |
+| False Survey | Do you ever eat dessert for breakfast? | MC | All the time, sometimes, never | 
 
 ##### Page 2
-| Question Type | Question | Answer Type | Answer Options | Page Number |
-| ------------- | ------------- | ------------- | ------------- | --- |
-| False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 2 |
-| False Survey | Pick you favorite of these animals : | MC | Lion, tiger, bear, wolf | 2 |
-| False Survey | What is your favorite kind of weather? | ... | ... | 2 |
-| False Survey | What is your favorite shape? | ... | ... | 2 |
-| False Survey | | ... | ... | 2 |
-| False Survey | ... | ... | ... | 2 |
-| False Survey | ... | ... | ... | 2 |
-| False Survey | ... | ... | ... | 2 |
-| False Survey | ... | ... | ... | 2 |
-| False Survey | ... | ... | ... | 2 |
+| Question Type | Question | Answer Type | Answer Options | 
+| ------------- | ------------- | ------------- | ------------- | 
+| False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 
+| False Survey | Pick you favorite of these animals : | MC | Lion, tiger, bear, wolf | 
+| False Survey | What is your favorite kind of weather? | ... | ... | 
+| False Survey | What is your favorite shape? | ... | ... | 
+| False Survey | | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
 
 ##### Page 3
-| Question Type | Question | Answer Type | Answer Options | Page Number |
-| ------------- | ------------- | ------------- | ------------- | --- |
-| False Survey | ... | ... | ... | 3 |
-| False Survey | ... | ... | ... | 3 |
-| False Survey | ... | ... | ... | 3 |
-| False Survey | ... | ... | ... | 3 |
-| False Survey | ... | ... | ... | 3 |
-| False Survey | ... | ... | ... | 3 |
-| False Survey | ... | ... | ... | 3 |
-| False Survey | ... | ... | ... | 3 |
-| False Survey | ... | ... | ... | 3 |
-| False Survey | ... | ... | ... | 3 |
+| Question Type | Question | Answer Type | Answer Options | 
+| ------------- | ------------- | ------------- | ------------- | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
 
 ##### Page 4
 | Question Type | Question | Answer Type | Answer Options | 
