@@ -87,9 +87,9 @@ Jump to:
 | False Survey | How often do you make an effort to exercise? | ... | ... | 6 |
 | False Survey | Do you go to therapy? | MC | Yes, no | 6 |
 | False Survey | When you get sick, do you take sick days? | MC | Always, never, sometimes | 6 |
-| False Survey | ... | ... | ... | 6 |
-| False Survey | ... | ... | ... | 6 |
-| False Survey | ... | ... | ... | 6 |
+| False Survey | Do you regularly go to the dentist? | MC | yes, no | 6 |
+| False Survey | Do you regularly see a general care doctor? | MC | yes, no | 6 |
+| False Survey | Do you ever eat dessert for breakfast? | MC | All the time, sometimes, never | 6 |
 | False Survey | You are standing on a train track in front of a lever, and a train is coming. On the current track, there are 5 workers who do not see the train, but on the other track accessed by pulling the lever, there is 1 worker. Do you pull the lever? | MC | I pull the lever, killing 1 worker, I don't pull the lever and let the 5 die | 7 |
 | False Survey | ... | ... | ... | 7 |
 | False Survey | ... | ... | ... | 7 |
