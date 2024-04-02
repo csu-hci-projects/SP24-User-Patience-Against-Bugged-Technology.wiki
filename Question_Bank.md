@@ -15,12 +15,12 @@ Jump to:
 #### Page Themes
 | Page Number | Theme |
 | ----------- | ------------ | 
-| Page 1 | Zodiac Questions | 
+| Page 1 | Lifestyle | 
 | Page 2 | Favorite Things | 
 | Page 3 | Favorite Things pt.2 |
 | Page 4 | Personality | 
 | Page 5 | Personality pt. 2|
-| Page 6 | Lifestyle | 
+| Page 6 | Zodiac | 
 | Page 7 | Philosophy |
 | Page 8 | Simple Logic | 
 | Page 9 | Preferences |
@@ -30,16 +30,18 @@ Jump to:
 #### Questions
 | Question Type | Question | Answer Type | Answer Options | Page Number |
 | ------------- | ------------- | ------------- | ------------- | --- |
-| False Survey | What month were you born in? | MC | Jan, Fed, Mar, Apr, etc | 1 |
-| False Survey | Do you know your zodiac? | MC | yes, no | 1 |
-| False Survey | If you do know your zodiac, what is it? | MC | I don’t know my zodiac, virgo, capricorn, cancer, libra, pisces, Taurus, aries, gemini, leo, sagittarius, scorpio, aquarius | 1 |
-| False Survey | Do you feel connected to your zodiac sign? | MC | I don’t know anything about my zodiac, not really, somewhat, yes | 1 | 
-| False Survey | Have you ever read horoscopes? | MC | yes, no | 1 | 
-| False Survey | Do you feel like any horoscope you may have read was accurate? | MC | I’ve never read my horoscope, no, yes | 1 |
-| False Survey | Do you believe in horoscopes? | MC |  yes, no, maybe | 1 |
-| False Survey | How much do you consider your zodiac sign? | MC | Never, rarely, sometimes, often | 1 |
-| False Survey | How do you feel about people who believe in the zodiac? | MC | I don’t like them, I have no opinion on them, I like them | 1 |
-| False Survey | Do you enjoy reading about zodiacs? | MC | Never, Sometimes, Always | 1 |
+
+| False Survey | Do you use social media? | MC | Yes, no | 1 |
+| False Survey | When you sleep, do you run hot or run cold? | MC | Hot, Cold | 1 |
+| False Survey | Do you prefer waking up early or going to sleep late? | ... | ... | 1 |
+| False Survey | How conscientiousness are you about your diet? | ... | ... | 1 |
+| False Survey | How often do you make an effort to exercise? | ... | ... | 1 |
+| False Survey | Do you go to therapy? | MC | Yes, no | 1 |
+| False Survey | When you get sick, do you take sick days? | MC | Always, never, sometimes | 1 |
+| False Survey | Do you regularly go to the dentist? | MC | yes, no | 1 |
+| False Survey | Do you regularly see a general care doctor? | MC | yes, no | 1 |
+| False Survey | Do you ever eat dessert for breakfast? | MC | All the time, sometimes, never | 1 |
+
 | False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 2 |
 | False Survey | Pick you favorite of these animals : | MC | Lion, tiger, bear, wolf | 2 |
 | False Survey | What is your favorite kind of weather? | ... | ... | 2 |
@@ -50,6 +52,7 @@ Jump to:
 | False Survey | ... | ... | ... | 2 |
 | False Survey | ... | ... | ... | 2 |
 | False Survey | ... | ... | ... | 2 |
+
 | False Survey | ... | ... | ... | 3 |
 | False Survey | ... | ... | ... | 3 |
 | False Survey | ... | ... | ... | 3 |
@@ -60,6 +63,7 @@ Jump to:
 | False Survey | ... | ... | ... | 3 |
 | False Survey | ... | ... | ... | 3 |
 | False Survey | ... | ... | ... | 3 |
+
 | False Survey | Are you introverted or extroverted? | MC | Introverted, extroverted, ambiverted | 4 |
 | False Survey | Would you consider yourself a patient person? | MC | Yes, no | 4 |
 | False Survey | ... | ... | ... | 4 |
@@ -70,6 +74,7 @@ Jump to:
 | False Survey | ... | ... | ... | 4 |
 | False Survey | ... | ... | ... | 4 |
 | False Survey | ... | ... | ... | 4 |
+
 | False Survey | ... | ... | ... | 5 |
 | False Survey | ... | ... | ... | 5 |
 | False Survey | ... | ... | ... | 5 |
@@ -80,16 +85,18 @@ Jump to:
 | False Survey | ... | ... | ... | 5 |
 | False Survey | ... | ... | ... | 5 |
 | False Survey | ... | ... | ... | 5 |
-| False Survey | Do you use social media? | MC | Yes, no | 6 |
-| False Survey | When you sleep, do you run hot or run cold? | MC | Hot, Cold | 6 |
-| False Survey | Do you prefer waking up early or going to sleep late? | ... | ... | 6 |
-| False Survey | How conscientiousness are you about your diet? | ... | ... | 6 |
-| False Survey | How often do you make an effort to exercise? | ... | ... | 6 |
-| False Survey | Do you go to therapy? | MC | Yes, no | 6 |
-| False Survey | When you get sick, do you take sick days? | MC | Always, never, sometimes | 6 |
-| False Survey | Do you regularly go to the dentist? | MC | yes, no | 6 |
-| False Survey | Do you regularly see a general care doctor? | MC | yes, no | 6 |
-| False Survey | Do you ever eat dessert for breakfast? | MC | All the time, sometimes, never | 6 |
+
+| False Survey | What month were you born in? | MC | Jan, Fed, Mar, Apr, etc | 6 |
+| False Survey | Do you know your zodiac? | MC | yes, no | 6 |
+| False Survey | If you do know your zodiac, what is it? | MC | I don’t know my zodiac, virgo, capricorn, cancer, libra, pisces, Taurus, aries, gemini, leo, sagittarius, scorpio, aquarius | 6 |
+| False Survey | Do you feel connected to your zodiac sign? | MC | I don’t know anything about my zodiac, not really, somewhat, yes | 6 | 
+| False Survey | Have you ever read horoscopes? | MC | yes, no | 6 | 
+| False Survey | Do you feel like any horoscope you may have read was accurate? | MC | I’ve never read my horoscope, no, yes | 6 |
+| False Survey | Do you believe in horoscopes? | MC |  yes, no, maybe | 6 |
+| False Survey | How much do you consider your zodiac sign? | MC | Never, rarely, sometimes, often | 6 |
+| False Survey | How do you feel about people who believe in the zodiac? | MC | I don’t like them, I have no opinion on them, I like them | 6 |
+| False Survey | Do you enjoy reading about zodiacs? | MC | Never, Sometimes, Always | 6 |
+
 | False Survey | You are standing on a train track in front of a lever, and a train is coming. On the current track, there are 5 workers who do not see the train, but on the other track accessed by pulling the lever, there is 1 worker. Do you pull the lever? | MC | I pull the lever, killing 1 worker, I don't pull the lever and let the 5 die | 7 |
 | False Survey | ... | ... | ... | 7 |
 | False Survey | ... | ... | ... | 7 |
