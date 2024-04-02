@@ -33,9 +33,9 @@ Jump to:
 | ------------- | ------------- | ------------- | ------------- | 
 | False Survey | Do you use social media? | MC | Yes, no |
 | False Survey | When you sleep, do you run hot or run cold? | MC | Hot, Cold |
-| False Survey | Do you prefer waking up early or going to sleep late? | ... | ... | 
-| False Survey | How conscientiousness are you about your diet? | ... | ... | 
-| False Survey | How often do you make an effort to exercise? | ... | ... |
+| False Survey | Do you prefer waking up early or going to sleep late? | MC | Early, late, neither, both | 
+| False Survey | How conscientiousness are you about your diet? | MC | I don’t care, I consider it sometimes, I consider it often, I’m very aware of my diet | 
+| False Survey | How often do you make an effort to exercise? | MC | Never, Sometimes, Often, Daily |
 | False Survey | Do you go to therapy? | MC | Yes, no |
 | False Survey | When you get sick, do you take sick days? | MC | Always, never, sometimes |
 | False Survey | Do you regularly go to the dentist? | MC | yes, no |
