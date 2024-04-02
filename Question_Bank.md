@@ -34,10 +34,10 @@ Jump to:
 | False Survey | ... | ... | ... | 1 |
 | False Survey | ... | ... | ... | 1 |
 | False Survey | ... | ... | ... | 1 | 
-| False Survey | You are standing on a train track in front of a lever, and a train is coming. On the current track, there are 5 workers who do not see the train, but on the other track accessed by pulling the lever, there is 1 worker. Do you pull the lever? | MC | I pull the lever, killing 1 worker, I don't pull the lever and let the 5 die | 1 | 
-| False Survey | Would you consider yourself a patient person? | MC | Yes, no | 1 |
-| False Survey | Do you use social media? | MC | Yes, no |1|
-| False Survey | When you sleep, do you run hot or run cold? | MC | Hot, Cold | 1 |
+| False Survey | ... | ... | ... | 1 | 
+| False Survey | ... | ... | ... | 1 |
+| False Survey | ... | ... | ... | 1 |
+| False Survey | ... | ... | ... | 1 |
 | False Survey | ... | ... | ... | 1 |
 | False Survey | ... | ... | ... | 1 |
 | False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 2 |
@@ -61,6 +61,7 @@ Jump to:
 | False Survey | ... | ... | ... | 3 |
 | False Survey | ... | ... | ... | 3 |
 | False Survey | Are you introverted or extroverted? | MC | Introverted, extroverted, ambiverted | 4 |
+| False Survey | Would you consider yourself a patient person? | MC | Yes, no | 4 |
 | False Survey | ... | ... | ... | 4 |
 | False Survey | ... | ... | ... | 4 |
 | False Survey | ... | ... | ... | 4 |
@@ -69,7 +70,6 @@ Jump to:
 | False Survey | ... | ... | ... | 4 |
 | False Survey | ... | ... | ... | 4 |
 | False Survey | ... | ... | ... | 4 |
-| False Survey | ... | ... | ... | 4 |
 | False Survey | ... | ... | ... | 5 |
 | False Survey | ... | ... | ... | 5 |
 | False Survey | ... | ... | ... | 5 |
@@ -80,6 +80,8 @@ Jump to:
 | False Survey | ... | ... | ... | 5 |
 | False Survey | ... | ... | ... | 5 |
 | False Survey | ... | ... | ... | 5 |
+| False Survey | Do you use social media? | MC | Yes, no | 6 |
+| False Survey | When you sleep, do you run hot or run cold? | MC | Hot, Cold | 6 |
 | False Survey | ... | ... | ... | 6 |
 | False Survey | ... | ... | ... | 6 |
 | False Survey | ... | ... | ... | 6 |
@@ -88,9 +90,7 @@ Jump to:
 | False Survey | ... | ... | ... | 6 |
 | False Survey | ... | ... | ... | 6 |
 | False Survey | ... | ... | ... | 6 |
-| False Survey | ... | ... | ... | 6 |
-| False Survey | ... | ... | ... | 6 |
-| False Survey | ... | ... | ... | 7 |
+| False Survey | You are standing on a train track in front of a lever, and a train is coming. On the current track, there are 5 workers who do not see the train, but on the other track accessed by pulling the lever, there is 1 worker. Do you pull the lever? | MC | I pull the lever, killing 1 worker, I don't pull the lever and let the 5 die | 7 |
 | False Survey | ... | ... | ... | 7 |
 | False Survey | ... | ... | ... | 7 |
 | False Survey | ... | ... | ... | 7 |
