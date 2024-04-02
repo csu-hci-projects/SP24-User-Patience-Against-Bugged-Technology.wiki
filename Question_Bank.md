@@ -14,7 +14,7 @@ Jump to:
 ## False Survey
 | Question Type | Question | Answer Type | Answer Options | Page Number |
 | ------------- | ------------- | ------------- | ------------- | --- |
-| Page 1 Theme: Zodiac Questions | -- | -- | -- |
+| -- | Page 1 Theme: Zodiac Questions | -- | -- |
 | False Survey | What month were you born in? | MC | Jan, Fed, Mar, Apr, etc | 1 |
 | False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 1 |
 | False Survey | Pick an animal : | MC | Lion, tiger, bear, wolf | 1 |
