@@ -25,5 +25,8 @@
 ## After Survey
 | Question Type | Question | Answer Type | Answer Options |
 | ------------- | ------------- | ------------- | ------------- |
+| After Survey | How would you rate your current level of frustration? | MC | Not frustrated, moderately frustrated, highly frustrated| 
+| After Survey | At what point did you feel the most frustrated with the technology? | FA | -- |
+| After Survey | Throughout the test, did you believe the bug was intentional? | MC | Yes, no |
 | After Survey | ... | ... | ... |
 | After Survey | ... | ... | ... |
