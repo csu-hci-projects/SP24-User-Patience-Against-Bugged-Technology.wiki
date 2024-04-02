@@ -50,6 +50,7 @@ Jump to:
 | ------------- | ------------- | ------------- | ------------- |
 | After Survey | How would you rate your current level of frustration? | MC | Not frustrated, moderately frustrated, highly frustrated| 
 | After Survey | At what point did you feel the most frustrated with the technology? | FA | -- |
+| After Survey | What was the most frustrating part of the quiz? | MC | The bug, the length of the quiz, other |
 | After Survey | Throughout the test, did you believe the bug was intentional? | MC | Yes, no |
 | After Survey | Of the 10 pages, at which page would you say you started to consider quitting? | MC | 1,2,3,4,5,6,7,8,9,10, I didn't consider quitting |
 | After Survey | Did you attempt trouble shooting the bug? | MC | Yes, no |
