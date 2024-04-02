@@ -4,3 +4,9 @@
 | Demographics | What gender do you identify as? | MC | Female, Male, Non-binary, Prefer not to say, Other|
 | Demographics | Please specify your ethnicity: | MC | Caucasian, African-American, Latino or Hispanic, Asian, Native American, Native Hawaiian or Pacific Islander, Two or More, Other/Unknown, Prefer not to say|
 | Demographics | How would you rate your proficiency with technology? | MC | Low, Medium, High|
+| False Survey | What month were you born in? | MC | Jan, Fed, Mar, Apr, etc |
+| FS | What is your favorite color? | MC | ROYGBIV, pink, black, white |
+| FS | Pick an animal : | MC | Lion, tiger, bear, wolf |
+| FS | Are you introverted or extroverted? | MC | Introverted, extroverted, ambiverted |
+| FS | You are standing on a train track in front of a lever, and a train is coming. On the current track, there are 5 workers who do not see the train, but on the other track accessed by pulling the lever, there is 1 worker. Do you pull the lever? | MC | I pull the lever, killing 1 worker, I don't pull the lever and let the 5 die |
+
