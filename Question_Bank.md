@@ -49,10 +49,10 @@ Jump to:
 | False Survey | Pick you favorite of these animals : | MC | Lion, tiger, bear, wolf | 
 | False Survey | What is your favorite kind of weather? | ... | ... | 
 | False Survey | What is your favorite shape? | ... | ... | 
-| False Survey | | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
+| False Survey | What kind of music do you like listening to? | MC | Rock, hip hop/rap, R+B, etc  | 
+| False Survey | What’s your favorite breakfast cereal? | MC | ... | 
+| False Survey | What’s your favorite kind of candy? | ... | ... | 
+| False Survey | What is your favorite season? | MC | Spring, Summer, Winter, Fall | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
 
