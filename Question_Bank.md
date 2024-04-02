@@ -7,7 +7,7 @@
 | Demographics | How would you rate your proficiency with technology? | MC | Low, Medium, High|
 ## False Survey
 | Question Type | Question | Answer Type | Answer Options | Page Number |
-| ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | --- |
 | False Survey | What month were you born in? | MC | Jan, Fed, Mar, Apr, etc | 1 |
 | False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 1 |
 | False Survey | Pick an animal : | MC | Lion, tiger, bear, wolf | 1 |
