@@ -30,7 +30,6 @@ Jump to:
 #### Questions
 | Question Type | Question | Answer Type | Answer Options | Page Number |
 | ------------- | ------------- | ------------- | ------------- | --- |
-
 | False Survey | Do you use social media? | MC | Yes, no | 1 |
 | False Survey | When you sleep, do you run hot or run cold? | MC | Hot, Cold | 1 |
 | False Survey | Do you prefer waking up early or going to sleep late? | ... | ... | 1 |
