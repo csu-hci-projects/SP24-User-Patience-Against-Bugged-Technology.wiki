@@ -31,20 +31,21 @@ Jump to:
 | Question Type | Question | Answer Type | Answer Options | Page Number |
 | ------------- | ------------- | ------------- | ------------- | --- |
 | False Survey | What month were you born in? | MC | Jan, Fed, Mar, Apr, etc | 1 |
-| False Survey | ... | ... | ... | 1 |
-| False Survey | ... | ... | ... | 1 |
-| False Survey | ... | ... | ... | 1 | 
-| False Survey | ... | ... | ... | 1 | 
-| False Survey | ... | ... | ... | 1 |
-| False Survey | ... | ... | ... | 1 |
-| False Survey | ... | ... | ... | 1 |
-| False Survey | ... | ... | ... | 1 |
-| False Survey | ... | ... | ... | 1 |
+| False Survey | Do you know your zodiac? | MC | yes, no | 1 |
+| False Survey | If you do know your zodiac, what is it? | MC | I don’t know my zodiac, virgo, capricorn, cancer, libra, pisces, 
+Taurus, aries, gemini, leo, sagittarius, scorpio, aquarius | 1 |
+| False Survey | Do you feel connected to your zodiac sign? | MC | I don’t know anything about my zodiac, not really, somewhat, yes | 1 | 
+| False Survey | Have you ever read horoscopes? | MC | yes, no | 1 | 
+| False Survey | Do you feel like any horoscope you may have read was accurate? | MC | I’ve never read my horoscope, no, yes | 1 |
+| False Survey | Do you believe in horoscopes? | MC |  yes, no, maybe | 1 |
+| False Survey | How much do you consider your zodiac sign? | MC | Never, rarely, sometimes, often | 1 |
+| False Survey | How do you feel about people who believe in the zodiac? | MC | I don’t like them, I have no opinion on them, I like them | 1 |
+| False Survey | Do you enjoy reading about zodiacs? | MC | Never, Sometimes, Always | 1 |
 | False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 2 |
 | False Survey | Pick you favorite of these animals : | MC | Lion, tiger, bear, wolf | 2 |
-| False Survey | ... | ... | ... | 2 |
-| False Survey | ... | ... | ... | 2 |
-| False Survey | ... | ... | ... | 2 |
+| False Survey | What is your favorite kind of weather? | ... | ... | 2 |
+| False Survey | What is your favorite shape? | ... | ... | 2 |
+| False Survey | | ... | ... | 2 |
 | False Survey | ... | ... | ... | 2 |
 | False Survey | ... | ... | ... | 2 |
 | False Survey | ... | ... | ... | 2 |
@@ -82,11 +83,11 @@ Jump to:
 | False Survey | ... | ... | ... | 5 |
 | False Survey | Do you use social media? | MC | Yes, no | 6 |
 | False Survey | When you sleep, do you run hot or run cold? | MC | Hot, Cold | 6 |
-| False Survey | ... | ... | ... | 6 |
-| False Survey | ... | ... | ... | 6 |
-| False Survey | ... | ... | ... | 6 |
-| False Survey | ... | ... | ... | 6 |
-| False Survey | ... | ... | ... | 6 |
+| False Survey | Do you prefer waking up early or going to sleep late? | ... | ... | 6 |
+| False Survey | How conscientiousness are you about your diet? | ... | ... | 6 |
+| False Survey | How often do you make an effort to exercise? | ... | ... | 6 |
+| False Survey | Do you go to therapy? | MC | Yes, no | 6 |
+| False Survey | When you get sick, do you take sick days? | MC | Always, never, sometimes | 6 |
 | False Survey | ... | ... | ... | 6 |
 | False Survey | ... | ... | ... | 6 |
 | False Survey | ... | ... | ... | 6 |
