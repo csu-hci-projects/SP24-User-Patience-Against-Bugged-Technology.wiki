@@ -12,21 +12,36 @@ Jump to:
 | Demographics | Please specify your ethnicity: | MC | Caucasian, African-American, Latino or Hispanic, Asian, Native American, Native Hawaiian or Pacific Islander, Two or More, Other/Unknown, Prefer not to say|
 | Demographics | How would you rate your proficiency with technology? | MC | Low, Medium, High|
 ## False Survey
+#### Page Themes
+| Page Number | Theme |
+| ----------- | ------------ | 
+| Page 1 | Zodiac Questions | 
+| Page 2 | Favorite Things | 
+| Page 3 | Favorite Things pt.2 |
+| Page 4 | Personality | 
+| Page 5 | Personality pt. 2|
+| Page 6 | Lifestyle | 
+| Page 7 | Philosophy |
+| Page 8 | Simple Logic | 
+| Page 9 | Preferences |
+| Page 10 | Feelings |
+
+
+#### Questions
 | Question Type | Question | Answer Type | Answer Options | Page Number |
 | ------------- | ------------- | ------------- | ------------- | --- |
-|  | Page 1 Theme: Zodiac Questions | 
 | False Survey | What month were you born in? | MC | Jan, Fed, Mar, Apr, etc | 1 |
-| False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 1 |
-| False Survey | Pick an animal : | MC | Lion, tiger, bear, wolf | 1 |
-| False Survey | Are you introverted or extroverted? | MC | Introverted, extroverted, ambiverted | 1 | 
+| False Survey | ... | ... | ... | 1 |
+| False Survey | ... | ... | ... | 1 |
+| False Survey | ... | ... | ... | 1 | 
 | False Survey | You are standing on a train track in front of a lever, and a train is coming. On the current track, there are 5 workers who do not see the train, but on the other track accessed by pulling the lever, there is 1 worker. Do you pull the lever? | MC | I pull the lever, killing 1 worker, I don't pull the lever and let the 5 die | 1 | 
 | False Survey | Would you consider yourself a patient person? | MC | Yes, no | 1 |
 | False Survey | Do you use social media? | MC | Yes, no |1|
 | False Survey | When you sleep, do you run hot or run cold? | MC | Hot, Cold | 1 |
 | False Survey | ... | ... | ... | 1 |
 | False Survey | ... | ... | ... | 1 |
-| False Survey | ... | ... | ... | 2 |
-| False Survey | ... | ... | ... | 2 |
+| False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 2 |
+| False Survey | Pick you favorite of these animals : | MC | Lion, tiger, bear, wolf | 2 |
 | False Survey | ... | ... | ... | 2 |
 | False Survey | ... | ... | ... | 2 |
 | False Survey | ... | ... | ... | 2 |
@@ -45,7 +60,7 @@ Jump to:
 | False Survey | ... | ... | ... | 3 |
 | False Survey | ... | ... | ... | 3 |
 | False Survey | ... | ... | ... | 3 |
-| False Survey | ... | ... | ... | 4 |
+| False Survey | Are you introverted or extroverted? | MC | Introverted, extroverted, ambiverted | 4 |
 | False Survey | ... | ... | ... | 4 |
 | False Survey | ... | ... | ... | 4 |
 | False Survey | ... | ... | ... | 4 |
