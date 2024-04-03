@@ -159,15 +159,15 @@ Jump to:
 ##### Page 10
 | Question Type | Question | Answer Type | Answer Options |
 | ------------- | ------------- | ------------- | ------------- | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
+| False Survey | Do you feel angry? | MC | Yes, no | 
+| False Survey | Do you feel tired? | MC | Yes, no | 
+| False Survey | Are you tired of this quiz? | MC | Yes, no | 
+| False Survey | Do you hate the quiz? | MC | Yes, no | 
+| False Survey | Would you take this quiz again? | MC | Yes, no | 
+| False Survey | Are you frustrated? | MC | Yes, no | 
+| False Survey | Would you say you get frustrated often? | MC | Yes, no |
+| False Survey | When you experience anger, do you feel hotter? | MC | I've never noticed any temperature change, I do get hotter, I don't change temperatures | 
+| False Survey | How close are you to giving up? | MC | I could do this all day, please let this be the last page | 
 | False Survey | ... | ... | ... | 
 
 ## After Survey
