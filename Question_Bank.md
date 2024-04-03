@@ -47,11 +47,11 @@ Jump to:
 | ------------- | ------------- | ------------- | ------------- | 
 | False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 
 | False Survey | Pick you favorite of these animals : | MC | Lion, tiger, bear, wolf | 
-| False Survey | What is your favorite kind of weather? | ... | ... | 
-| False Survey | What is your favorite shape? | ... | ... | 
+| False Survey | What is your favorite kind of weather? | MC | Rainy, sunny, snowy | 
+| False Survey | What is your favorite shape? | MC | circle, square, triangle | 
 | False Survey | What kind of music do you like listening to? | MC | Rock, hip hop/rap, R+B, etc  | 
-| False Survey | What’s your favorite breakfast cereal? | MC | ... | 
-| False Survey | What’s your favorite kind of candy? | ... | ... | 
+| False Survey | What’s your favorite breakfast cereal? | MC | Cocoa puffs, Cheerios, Frosted flakes, Raisin Bran | 
+| False Survey | What’s your favorite kind of candy? | MC | Sour candy, chocolate candy | 
 | False Survey | What is your favorite season? | MC | Spring, Summer, Winter, Fall | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
