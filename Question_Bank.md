@@ -53,8 +53,8 @@ Jump to:
 | False Survey | What’s your favorite breakfast cereal? | MC | Cocoa puffs, Cheerios, Frosted flakes, Raisin Bran | 
 | False Survey | What’s your favorite kind of candy? | MC | Sour candy, chocolate candy | 
 | False Survey | What is your favorite season? | MC | Spring, Summer, Winter, Fall | 
-| False Survey | What is your favorite low-budget meal? | ... | Mac and cheese, ramen, hot dogs, bologna sandwich, other | 
-| False Survey | What is your favorite thing to do at home? | ... | ... | 
+| False Survey | What is your favorite low-budget meal? | MC | Mac and cheese, ramen, hot dogs, bologna sandwich, other | 
+| False Survey | What is your favorite thing to do at home? | MC | Sleep, eat, play games, hang out with partner, hang out with pets, other | 
 
 ##### Page 3
 | Question Type | Question | Answer Type | Answer Options | 
