@@ -17,13 +17,13 @@ Jump to:
 | ----------- | ------------ | 
 | [Page 1](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-1) | Lifestyle | 
 | [Page 2](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-2) | Favorite Things | 
-| [Page 3](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-3) | Favorite Things pt.2 |
+| [Page 3](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-3) | Preferences |
 | [Page 4](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-4) | Personality | 
-| [Page 5](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-5) | Personality pt. 2|
-| [Page 6](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-6) | Zodiac | 
+| [Page 5](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-5) | Zodiac|
+| [Page 6](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-6) | Personality pt. 2 | 
 | [Page 7](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-7) | Philosophy |
 | [Page 8](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-8) | Simple Logic | 
-| [Page 9](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-9) | Preferences |
+| [Page 9](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-9) | Favorite Things pt.2 |
 | [Page 10](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-10) | Feelings |
 
 
@@ -53,12 +53,13 @@ Jump to:
 | False Survey | What’s your favorite breakfast cereal? | MC | Cocoa puffs, Cheerios, Frosted flakes, Raisin Bran | 
 | False Survey | What’s your favorite kind of candy? | MC | Sour candy, chocolate candy | 
 | False Survey | What is your favorite season? | MC | Spring, Summer, Winter, Fall | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
+| False Survey | What is your favorite low-budget meal? | ... | Mac and cheese, ramen, hot dogs, bologna sandwich, other | 
+| False Survey | What is your favorite thing to do at home? | ... | ... | 
 
 ##### Page 3
 | Question Type | Question | Answer Type | Answer Options | 
 | ------------- | ------------- | ------------- | ------------- | 
+| False Survey | Dogs or cats? | MC | Dogs, cats, neither | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
@@ -69,6 +70,8 @@ Jump to:
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
+| False Survey | ... | ... | ... | 
+
 
 ##### Page 4
 | Question Type | Question | Answer Type | Answer Options | 
@@ -142,8 +145,6 @@ Jump to:
 ##### Page 9
 | Question Type | Question | Answer Type | Answer Options | 
 | ------------- | ------------- | ------------- | ------------- | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
