@@ -124,8 +124,8 @@ Jump to:
 | False Survey | Do you think music is a universal language? | MC | Yes, no | 
 | False Survey | Do you think the world would be more peacefull if kids were in charge? | ... | ... | 
 | False Survey | Do you think the world would be more peaceful if robots were in charge? | ... | ... | 
-| False Survey | ... | ... | ... |
-| False Survey | ... | ... | ... | 
+| False Survey | If it was possible to live forever, would you want to? | ... | ... |
+| False Survey |  | ... | ... | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
 
@@ -168,7 +168,7 @@ Jump to:
 | False Survey | Would you say you get frustrated often? | MC | Yes, no |
 | False Survey | When you experience anger, do you feel hotter? | MC | I've never noticed any temperature change, I do get hotter, I don't change temperatures | 
 | False Survey | How close are you to giving up? | MC | I could do this all day, please let this be the last page | 
-| False Survey | ... | ... | ... | 
+| False Survey | If I told you this survey was never going to end, how would that make you feel?| MC | angry, sad, overwhelmed, frustrated, happy, excited | 
 
 ## After Survey
 | Question Type | Question | Answer Type | Answer Options |
