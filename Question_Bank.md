@@ -119,11 +119,11 @@ Jump to:
 | Question Type | Question | Answer Type | Answer Options | 
 | ------------- | ------------- | ------------- | ------------- |
 | False Survey | You are standing on a train track in front of a lever, and a train is coming. On the current track, there are 5 workers who do not see the train, but on the other track accessed by pulling the lever, there is 1 worker. Do you pull the lever? | MC | I pull the lever, killing 1 worker, I don't pull the lever and let the 5 die |
-| False Survey | ... | ... | ... |
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
+| False Survey | Which do you think came first, the chicken or the egg? | ... | ... |
+| False Survey | If someone made a clone of you, who had all of your memmories and your exact body, would you consider that clone "you", or would you consider the clone to be "someone else", so to speak?  | MC | If we ave the same memories/body then the clone is me, the clone is someone else | 
+| False Survey | Do you think music is a universal language? | MC | Yes, no | 
+| False Survey | Do you think the world would be more peacefull if kids were in charge? | ... | ... | 
+| False Survey | Do you think the world would be more peaceful if robots were in charge? | ... | ... | 
 | False Survey | ... | ... | ... |
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
