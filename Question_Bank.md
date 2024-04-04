@@ -60,15 +60,15 @@ Jump to:
 | Question Type | Question | Answer Type | Answer Options | 
 | ------------- | ------------- | ------------- | ------------- | 
 | False Survey | Dogs or cats? | MC | Dogs, cats, neither | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
+| False Survey | White, milk, or dark chocolate? | ... | ... | 
+| False Survey | Do you prefer waffles or pancakes? | ... | ... | 
+| False Survey | Would you rather have a sweet or savory breakfast? | ... | ... | 
+| False Survey | Do you prefer to wear more masculine or feminine clothes? | ... | ... | 
+| False Survey | Do you like morning or night showers better? | ... | ... | 
+| False Survey | Vampires or werewolves? | ... | ... | 
+| False Survey | Burritos or tacos? | ... | ... | 
+| False Survey | Do you prefer dawn or dusk? | ... | ... | 
+| False Survey |  | ... | ... | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
 
