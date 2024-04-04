@@ -132,8 +132,8 @@ Jump to:
 ##### Page 8
 | Question Type | Question | Answer Type | Answer Options | 
 | ------------- | ------------- | ------------- | ------------- |
-| False Survey | ... | ... | ... |
-| False Survey | ... | ... | ... | 
+| False Survey | There are two ducks in front of a duck, two ducks behind a duck and a duck in the middle. How many ducks are there? | MC | 3, 5, 4, 6 |
+| False Survey | Five people were eating apples, A finished before B, but behind C. D finished before E, but behind B. What was the finishing order?| ... | ... | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
 | False Survey | ... | ... | ... | 
