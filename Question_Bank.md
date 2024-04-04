@@ -68,9 +68,9 @@ Jump to:
 | False Survey | Vampires or werewolves? | ... | ... | 
 | False Survey | Burritos or tacos? | ... | ... | 
 | False Survey | Do you prefer dawn or dusk? | ... | ... | 
-| False Survey |  | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
+| False Survey | Do you sleep on the left or the right side of the bed? | ... | ... | 
+| False Survey | Beaches or mountains? | ... | ... | 
+| False Survey | When working, would you rather be given a logical task or a creative one? | ... | ... | 
 
 
 ##### Page 4
