@@ -46,7 +46,7 @@ Jump to:
 | Question Type | Question | Answer Type | Answer Options | 
 | ------------- | ------------- | ------------- | ------------- | 
 | False Survey | What is your favorite color? | MC | ROYGBIV, pink, black, white | 
-| False Survey | Pick you favorite of these animals : | MC | Lion, tiger, bear, wolf | 
+| False Survey | Pick your favorite of these animals : | MC | Lion, tiger, bear, wolf | 
 | False Survey | What is your favorite kind of weather? | MC | Rainy, sunny, snowy | 
 | False Survey | What is your favorite shape? | MC | circle, square, triangle | 
 | False Survey | What kind of music do you like listening to? | MC | Rock, hip hop/rap, R+B, etc  | 
