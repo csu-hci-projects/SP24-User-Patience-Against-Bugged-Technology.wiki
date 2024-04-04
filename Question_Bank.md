@@ -78,9 +78,9 @@ Jump to:
 | ------------- | ------------- | ------------- | ------------- | 
 | False Survey | Are you introverted or extroverted? | MC | Introverted, extroverted, ambiverted |
 | False Survey | Would you consider yourself a patient person? | MC | Yes, no | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... |
+| False Survey | Do you value material wealth or emotional wealth more? | MC | Material wealth, wmotional wealth | 
+| False Survey | Which of the folowing would you say you are most scared of? | MC | Heights, confined spaces, the dark, spiders, the supernatural | 
+| False Survey |  | ... | ... |
 | False Survey | ... | ... | ... |
 | False Survey | ... | ... | ... |
 | False Survey | ... | ... | ... | 
@@ -125,9 +125,9 @@ Jump to:
 | False Survey | Do you think the world would be more peacefull if kids were in charge? | ... | ... | 
 | False Survey | Do you think the world would be more peaceful if robots were in charge? | ... | ... | 
 | False Survey | If it was possible to live forever, would you want to? | ... | ... |
-| False Survey |  | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
+| False Survey | Can a person be happy and sad at the same time? | ... | ... | 
+| False Survey | Do you think humanity is inherantly good or bad? | MC | Good, Bad, Neither, Both | 
+| False Survey | Would life be worthwhile if you never experienced pain? | ... | ... | 
 
 ##### Page 8
 | Question Type | Question | Answer Type | Answer Options | 
