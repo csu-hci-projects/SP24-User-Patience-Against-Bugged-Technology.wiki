@@ -80,12 +80,12 @@ Jump to:
 | False Survey | Would you consider yourself a patient person? | MC | Yes, no | 
 | False Survey | Do you value material wealth or emotional wealth more? | MC | Material wealth, wmotional wealth | 
 | False Survey | Which of the folowing would you say you are most scared of? | MC | Heights, confined spaces, the dark, spiders, the supernatural | 
-| False Survey | When there is an important task you need to complete, how do you go about it? | ... | I start working immediately and get it done as soon as possible, I procrastinate, I plan and spread the work out carefully over the time I have |
+| False Survey | When there is an important task you need to complete, how do you go about it? | MC | I start working immediately and get it done as soon as possible, I procrastinate, I plan and spread the work out carefully over the time I have |
 | False Survey | What word would people most likely use to descibe you? | MC | Smart, kind, impulsive, quiet |
-| False Survey | When something you own breaks, what is the first thing you do? | ... | try to fix it myself, throw it away/replace it, ask a professional to fix it for me, try to ignore it |
-| False Survey | Do you find the most enjoyment in books, movies, or video games? | ... | ... | 
-| False Survey | If someone says a fact that is incorrect, how are you most likely to recat? | ... | Correct them, stay silent, question their wrong information | 
-| False Survey | Would you say you are good or bad at handling your own failures? | ... | ... | 
+| False Survey | When something you own breaks, what is the first thing you do? | MC | try to fix it myself, throw it away/replace it, ask a professional to fix it for me, try to ignore it |
+| False Survey | Do you find the most enjoyment in books, movies, or video games? | MC | Books, Movies, Video Games | 
+| False Survey | If someone says a fact that is incorrect, how are you most likely to react? | MC | Correct them, stay silent, question their wrong information | 
+| False Survey | Would you say you are good or bad at handling your own failures? | MC | Good, Bad, Not Sure | 
 
 ##### Page 5
 | Question Type | Question | Answer Type | Answer Options | 
