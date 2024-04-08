@@ -90,16 +90,16 @@ Jump to:
 ##### Page 5
 | Question Type | Question | Answer Type | Answer Options | 
 | ------------- | ------------- | ------------- | ------------- |
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... |
-| False Survey | ... | ... | ... |
-| False Survey | ... | ... | ... |
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... |
+| False Survey | Do you like plants? | MC | Yes, no, somewhat | 
+| False Survey | Do you like house plants? | MC | Yes, no, somewhat | 
+| False Survey | Which type of plant would you choose from flower, cactus, or trees | MC | Cactus, flower, and trees | 
+| False Survey | Would you like to vacation somewhere tropical?  | MC |Yes, No |
+| False Survey | Would you rather live somewhere humid or dry? | MC | humid, dry |
+| False Survey | Would you rather live in a hot, cold, or mild climate | MC | hot, cold, mild |
+| False Survey | Would you prefer to be somewhere landlocked or coastal? | MC | landlocked, coastal | 
+| False Survey | Do you prefer oceans, lakes, or rivers | MC | Oceans, lakes, rivers | 
+| False Survey | Do you prefer mountains, plains, or valleys? | MC |mountains, plains, valleys | 
+| False Survey | Do you enjoy outdoor activities?(walking, surfing, etc) | MC | Yes, No |
 
 ##### Page 6
 | Question Type | Question | Answer Type | Answer Options | 
