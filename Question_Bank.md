@@ -145,16 +145,16 @@ Jump to:
 ##### Page 9
 | Question Type | Question | Answer Type | Answer Options | 
 | ------------- | ------------- | ------------- | ------------- | 
-| False Survey | What is your favorite ice cream flavor | OR | ... | 
-| False Survey | What is your favorite animal? | OR | ... | 
-| False Survey | What is your favorite type of pizza? | OR | ... | 
-| False Survey | What is your favorite subject to study? | OR | ... | 
-| False Survey | What is your favorite movie? | OR | ... | 
-| False Survey | What is your favorite TV show? | OR | ... | 
-| False Survey | What is your favorite song? | OR | ... | 
-| False Survey | What is your favorite item of clothing? | OR | ... | 
-| False Survey | What is your favorite month of the year? | OR | ... | 
-| False Survey | What is your favorite beach activity? | OR | ... | 
+| False Survey | What is your favorite ice cream flavor | FA | ... | 
+| False Survey | What is your favorite animal? | FA | ... | 
+| False Survey | What is your favorite type of pizza? | FA | ... | 
+| False Survey | What is your favorite subject to study? | FA | ... | 
+| False Survey | What is your favorite movie? | FA | ... | 
+| False Survey | What is your favorite TV show? | FA | ... | 
+| False Survey | What is your favorite song? | FA | ... | 
+| False Survey | What is your favorite item of clothing? | FA | ... | 
+| False Survey | What is your favorite month of the year? | FA | ... | 
+| False Survey | What is your favorite beach activity? | FA | ... | 
 
 ##### Page 10
 | Question Type | Question | Answer Type | Answer Options |
