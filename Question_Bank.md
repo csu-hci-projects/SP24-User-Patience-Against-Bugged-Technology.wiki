@@ -140,6 +140,7 @@ Jump to:
 | False Survey | Do you use Pinterest? | MC | Yes, No | 
 | False Survey | Have you ever rated an app in the App Store? | MC | Yes, No |
 | False Survey | Who do you follow on social media? | MC |Friends and Family, Influencers, All of the above,  I don't use social media | 
+| False Survey | Do you use Youtube?  | MC | Yes, No | 
 | False Survey | Would the world be a better place without social media?  | FA | ... | 
 
 ##### Page 9
