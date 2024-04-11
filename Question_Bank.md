@@ -22,7 +22,7 @@ Jump to:
 | [Page 5](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-5) | Nature |
 | [Page 6](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-6) | Zodiac | 
 | [Page 7](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-7) | Philosophy |
-| [Page 8](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-8) | Simple Logic | 
+| [Page 8](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-8) | Social Media | 
 | [Page 9](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-9) | Favorite Things pt.2 |
 | [Page 10](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank#page-10) | Feelings |
 
@@ -132,15 +132,15 @@ Jump to:
 ##### Page 8
 | Question Type | Question | Answer Type | Answer Options | 
 | ------------- | ------------- | ------------- | ------------- |
-| False Survey | There are two ducks in front of a duck, two ducks behind a duck and a duck in the middle. How many ducks are there? | MC | 3, 5, 4, 6 |
-| False Survey | Five people were eating apples, A finished before B, but behind C. D finished before E, but behind B. What was the finishing order?| ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... |
-| False Survey | ... | ... | ... | 
-| False Survey | ... | ... | ... | 
+| False Survey | Do you use social media? | MC |Yes, No|
+| False Survey | Do you use Instagram? | MC | Yes, No | 
+| False Survey | Do you use Facebook? | MC | Yes, No | 
+| False Survey | Do you use Snapchat? | MC | Yes, No | 
+| False Survey | Do you use TikTok? | MC | Yes, No | 
+| False Survey | Do you use Pinterest? | MC | Yes, No | 
+| False Survey | Have you ever rated an app in the App Store? | MC | Yes, No |
+| False Survey | Who do you follow on social media? | MC |Friends and Family, Influencers, All of the above,  I don't use social media | 
+| False Survey | Would the world be a better place without social media?  | FA | ... | 
 
 ##### Page 9
 | Question Type | Question | Answer Type | Answer Options | 
