@@ -17,3 +17,20 @@
 | 92 | Alignment |
 | 95 | Alignment |
 | 98 | Alignment |
+| 13 | --- |
+| 5  | Unselectable |
+| 14 | Answer Swap |
+| 17 | Answer Swap |
+| 21 | Answer Swap |
+| 33 | Answer Swap |
+| 35 | Answer Swap |
+| 40 | Answer Swap |
+| 44 | Answer Swap |
+| 48 | Answer Swap |
+| 50 | Answer Swap |
+| 59 | Answer Swap |
+| 67 | Answer Swap |
+| 77 | Answer Swap |
+| 79 | Answer Swap |
+| 91 | Answer Swap |
+| 94 | Answer Swap |
