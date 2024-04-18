@@ -1,3 +1,5 @@
+The Alignment and Hover Bug cannot be put with one another, however they can both be in tandem with the Answer Swap and Unselectable bugs. This is because they deal with different elements of the question so they can operate separately.
+
 | Question # | Bug |
 | ------------- | ------------ |
 | 6 | Alignment |
