@@ -1,4 +1,19 @@
-
-***
-Test
-***
+| Question # | Bug |
+| ------------- | ------------ |
+| 6 | Alignment |
+| 22 | Alignment |
+| 23 | Alignment |
+| 34 | Alignment |
+| 37 | Alignment |
+| 38 | Alignment | 
+| 52 | Alignment |
+| 53 | Alignment | 
+| 56 | Alignment |
+| 60 | Alignment |
+| 69 | Alignment |
+| 80 | Alignment |
+| 84 | Alignment |
+| 89 | Alignment |
+| 92 | Alignment |
+| 95 | Alignment |
+| 98 | Alignment |
