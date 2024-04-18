@@ -34,3 +34,21 @@
 | 79 | Answer Swap |
 | 91 | Answer Swap |
 | 94 | Answer Swap |
+| ## | In Progress Below |
+| 18 | Unselectable |
+| 25 | Unselectable |
+| 27 | Unselectable | 
+| 31 | Unselectable |
+| 43 | Unselectable |
+| 45 | Unselectable |
+| 49 | Unselectable |
+| 58 | Unselectable |
+| 62 | Unselectable |
+| 64 | Unselectable |
+| 71 | Unselectable |
+| 76 | Unselectable |
+| 87 | Unselectable |
+| 82 | Unselectable |
+| 93 | Unselectable |
+| 96 | Unselectable |
+| 99 | Unselectable |
