@@ -20,7 +20,6 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 95 | Alignment |
 | 98 | Alignment |
 | 13 | --- |
-| 5  | Unselectable |
 | 14 | Answer Swap |
 | 17 | Answer Swap |
 | 21 | Answer Swap |
@@ -36,7 +35,8 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 79 | Answer Swap |
 | 91 | Answer Swap |
 | 94 | Answer Swap |
-| ## | In Progress Below |
+| -- | ---In Progress Below--- |
+| 5  | Unselectable |
 | 18 | Unselectable |
 | 25 | Unselectable |
 | 27 | Unselectable | 
