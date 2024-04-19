@@ -40,7 +40,7 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 25 | Unselectable |
 | 27 | Unselectable, Hover Heading | 
 | 31 | Unselectable |
-| 43 | Unselectable, Tiny Text |
+| 43 | Unselectable, Hover Heading |
 | 45 | Unselectable |
 | 49 | Unselectable |
 | 58 | Unselectable |
