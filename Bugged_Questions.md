@@ -1,3 +1,14 @@
+Bug Name | # of Questions | Description
+-- | -- | --
+Tiny Text | 1 | Self explanatory, the question text is really small. 
+Answer Swap | 2 | When you select one answer, the text of the answer switches with a different answer
+Hover Heading | 3 | Question only appears when you hover your cursor over it
+Alignment | | 
+</div></b>
+
+
+
+
 The Alignment and Hover Bug cannot be put with one another, however they can both be in tandem with the Answer Swap and Unselectable bugs. This is because they deal with different elements of the question so they can operate separately.
 
 | Question # | Bug |
