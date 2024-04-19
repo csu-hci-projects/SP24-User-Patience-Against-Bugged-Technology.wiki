@@ -2,7 +2,7 @@
 This project's functionality is heavily dependent on two things: setup, and permissions!  
 To set up this project locally you have to: 
 1. `ssh` into to a CSU CS Computer and make a directory called `public_html`.
-2. Clone the repository into that directory. `cd` into `public_html` using your terminal.
+2. Clone the repository into that directory. `cd` into `public_html` using your terminal. You will see a directory pup up within the directory under a name. It will probably be something insanely long like `SP24-User-Patience-Against-Bugged-Technology`. I will thus refer to this directory as `name-of-cloned-directory`
 3. `chmod 711 name-of-cloned-directory`
 4. `cd name-of-cloned-directory`
 5.  Run our bash file using the terminal command `bash permissions.sh` to update permissions all at once. 
