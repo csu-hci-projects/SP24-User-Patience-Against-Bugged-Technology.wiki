@@ -17,4 +17,7 @@ This project uses POST and CSV to store participant results. To read more, refer
 > [CSV Data Collection](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/CSV_Data)
   
 You can see our question bank for the survey here: 
-> [Question Bank](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Questions)
+> [Question Bank](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank)
+  
+You can see which questions are bugged, and learn more about our bugs here: 
+> [Bugs](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Bugs)
