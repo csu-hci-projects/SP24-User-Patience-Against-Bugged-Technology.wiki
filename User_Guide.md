@@ -2,4 +2,4 @@ This project was developed as a web application deployed via a CS student accoun
 > [CS Department Websites](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/CS_Apps)
   
 This project uses POST and CSV to store participant results. To read more, reference this page on our wiki:  
-> [CSV ](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/CSV_Data)
+> [CSV Data Collection](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/CSV_Data)
