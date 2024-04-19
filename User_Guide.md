@@ -1,3 +1,15 @@
+### Run it for Yourself!
+This project's functionality is heavily dependent on two things: setup, and permissions!  
+To set up this project locally you have to: 
+1. `ssh` into to a CSU CS Computer and make a directory called `public_html`.
+2. Clone the repository into that directory. `cd` into `public_html` using your terminal.
+3. `chmod 711 name-of-cloned-directory`
+4. `cd name-of-cloned-directory`
+5.  Run our bash file using the terminal command `bash permissions.sh` to update permissions all at once. 
+6. On any internet browser, pull up https://www.cs.colostate.edu/~YOUREID/name-of-cloned-directory/index.php
+7. See our web application for yourself! 
+
+### About
 This project was developed as a web application deployed via a CS student account. To read more about CS Websites, reference this page of our wiki: 
 > [CS Department Websites](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/CS_Apps)
   
