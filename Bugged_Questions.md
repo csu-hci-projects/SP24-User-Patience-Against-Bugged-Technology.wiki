@@ -35,7 +35,6 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 79 | Answer Swap |
 | 91 | Answer Swap |
 | 94 | Answer Swap |
-| -- | ---In Progress Below--- |
 | 5  | Unselectable |
 | 18 | Unselectable |
 | 25 | Unselectable |
