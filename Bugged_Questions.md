@@ -21,34 +21,38 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 98 | Alignment |
 | 13 | --- |
 | 14 | Answer Swap |
-| 17 | Answer Swap |
+| 17 | Answer Swap, Tiny Text |
 | 21 | Answer Swap |
 | 33 | Answer Swap |
 | 35 | Answer Swap |
 | 40 | Answer Swap |
-| 44 | Answer Swap |
+| 44 | Answer Swap, Tiny Text |
 | 48 | Answer Swap |
-| 50 | Answer Swap |
+| 50 | Answer Swap, Tiny Text |
 | 59 | Answer Swap |
 | 67 | Answer Swap |
-| 77 | Answer Swap |
+| 77 | Answer Swap, Tiny Text |
 | 79 | Answer Swap |
 | 91 | Answer Swap |
-| 94 | Answer Swap |
+| 94 | Answer Swap, Tiny Text |
 | 5  | Unselectable |
 | 18 | Unselectable |
 | 25 | Unselectable |
-| 27 | Unselectable | 
+| 27 | Unselectable, Tiny Text | 
 | 31 | Unselectable |
-| 43 | Unselectable |
+| 43 | Unselectable, Tiny Text |
 | 45 | Unselectable |
 | 49 | Unselectable |
 | 58 | Unselectable |
-| 62 | Unselectable |
+| 62 | Unselectable, Tiny Text |
 | 64 | Unselectable |
 | 71 | Unselectable |
 | 76 | Unselectable |
-| 82 | Unselectable |
+| 82 | Unselectable, Tiny Text |
 | 98 | Unselectable |
 | 101 | Unselectable |
-| 104 | Unselectable |
+| 104 | Unselectable, Tiny Text |
+| 103 | Tiny Text |
+| 3 | Tiny Text |
+| 12 | Tiny Text |
+| 19 | Tiny Text | 
