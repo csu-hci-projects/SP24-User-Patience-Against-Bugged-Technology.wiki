@@ -53,6 +53,5 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 101 | Unselectable |
 | 104 | Unselectable, Tiny Text |
 | 103 | Tiny Text |
-| 3 | Tiny Text |
 | 12 | Tiny Text |
 | 19 | Tiny Text | 
