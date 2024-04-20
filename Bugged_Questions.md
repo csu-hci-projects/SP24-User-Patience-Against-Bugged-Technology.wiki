@@ -1,11 +1,11 @@
 Bug Name | # of Questions | Description
 -- | -- | --
-Tiny Text | 1 | Self explanatory, the question text is really small. 
-Answer Swap | 2 | When you select one answer, the text of the answer switches with a different answer
-Hover Heading | 3 | Question only appears when you hover your cursor over it
-Moving text | | 
-Question Swap | | A different question appears when you try to answer the current question
-Answer Roadblblock | | You cannot select any of the answers except one
+Tiny Text | 10 | Self explanatory, the question text is really small. 
+Answer Swap | 15 | When you select one answer, the text of the answer switches with a different answer
+Hover Heading | 12 | Question only appears when you hover your cursor over it
+Moving text | 18 | Question text moves
+Question Swap | 1 | A different question appears when you try to answer the current question
+Answer Railroading | 15 | You cannot select any of the answers except one
 </div></b>
 
 
@@ -33,10 +33,10 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 21 | Answer Swap |
 | 22 | Moving Text |
 | 23 | Moving Text |
-| 24 | Hover Text |
-| 25 | Hover Text, Answer Railroading |
+| 24 | Hover Heading |
+| 25 | Hover Heading, Answer Railroading |
 | 26 | None |
-| 27 | Hover Text |
+| 27 | Hover Heading |
 | 28 | None |
 | 29 | None |
 | 30 | None |
