@@ -37,8 +37,8 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 25 | Hover Heading, Answer Railroading |
 | 26 | None |
 | 27 | Hover Heading |
-| 28 | None |
-| 29 | None |
+| 28 | Question Swap |
+| 29 | Question Swap |
 | 30 | None |
 | 31 | Answer Railroading |
 | 32 | None |
@@ -51,12 +51,12 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 39 | Moving Text |
 | 40 | Answer Swap |
 | 41 | None |
-| 42 | None | 
+| 42 | Question Swap | 
 | 43 | Answer Railroading, Hover Heading |
 | 44 | Tiny Text, Answer Swap |
 | 45 | Answer Railroading |
 | 46 | None |
-| 47 | None |
+| 47 | Question Swap |
 | 48 | Answer Swap |
 | 49 | Answer Railroading |
 | 50 | Answer Swap, Tiny Text |
@@ -64,7 +64,7 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 52 | Moving Text |
 | 53 | Moving Text |
 | 54 | None |
-| 55 | None |
+| 55 | Question Swap |
 | 56 | Moving Text |
 | 57 | None |
 | 58 | Hover Heading | 
@@ -74,7 +74,7 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 62 | Answer Railroading, Tiny Text |
 | 63 | None |
 | 64 | Answer Railroading |
-| 65 | None |
+| 65 | Question Swap |
 | 66 | None |
 | 67 | Answer Swap |
 | 68 | None |
@@ -82,7 +82,7 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 70 | None |
 | 71 | Answer Railroading |
 | 72 | Answer Railroading |
-| 73 | None |
+| 73 | Question Swap |
 | 74 | Hover Heading |
 | 75 | Hover Heading |
 | 76 | Hover Heading | 
@@ -94,7 +94,7 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 82 | Answer Railroading |
 | 83 | Hover Heading |
 | 84 | Moving Text |
-| 85 | None |
+| 85 | Question Swap |
 | 86 | None |
 | 87 | Hover Heading |
 | 88 | None |
@@ -105,8 +105,8 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 | 93 | Hover Heading |
 | 94 | Tiny Text | 
 | 95 | Moving Text | 
-| 96 | None |
-| 97 | None |
+| 96 | Question Swap |
+| 97 | Question Swap |
 | 98 | Answer Railroading |
 | 99 | None |
 | 100 | Moving Text |
