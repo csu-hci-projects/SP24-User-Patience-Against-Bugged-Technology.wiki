@@ -4,7 +4,7 @@ Tiny Text | 10 | Self explanatory, the question text is really small.
 Answer Swap | 15 | When you select one answer, the text of the answer switches with a different answer
 Hover Heading | 12 | Question only appears when you hover your cursor over it
 Moving text | 18 | Question text moves
-Question Swap | 1 | A different question appears when you try to answer the current question
+Question Swap | 11 | A different question appears when you try to answer the current question
 Answer Railroading | 15 | You cannot select any of the answers except one
 </div></b>
 
