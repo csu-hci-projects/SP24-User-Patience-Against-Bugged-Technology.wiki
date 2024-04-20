@@ -3,7 +3,9 @@ Bug Name | # of Questions | Description
 Tiny Text | 1 | Self explanatory, the question text is really small. 
 Answer Swap | 2 | When you select one answer, the text of the answer switches with a different answer
 Hover Heading | 3 | Question only appears when you hover your cursor over it
-Alignment | | 
+Moving text | | 
+Question Swap | | A different question appears when you try to answer the current question
+Answer Roadblblock | | You cannot select any of the answers except one
 </div></b>
 
 
@@ -13,56 +15,103 @@ The Alignment and Hover Bug cannot be put with one another, however they can bot
 
 | Question # | Bug |
 | ------------- | ------------ |
-| 6 | Alignment |
-| 22 | Alignment |
-| 23 | Alignment |
-| 34 | Alignment |
-| 37 | Alignment |
-| 38 | Alignment | 
-| 52 | Alignment |
-| 53 | Alignment | 
-| 56 | Alignment |
-| 60 | Alignment |
-| 69 | Alignment |
-| 80 | Alignment |
-| 84 | Alignment |
-| 89 | Alignment |
-| 92 | Alignment |
-| 95 | Alignment |
-| 98 | Alignment |
-| 13 | --- |
+| 5 | Answer Roadblblock |
+| 6 | Moving Text |
+| 7 | None |
+| 8 | None |
+| 9 | None |
+| 10 | Hover Heading | 
+| 11 | None |
+| 12 | Tiny Text | 
+| 13 | Question Swap |
 | 14 | Answer Swap |
-| 17 | Answer Swap, Tiny Text |
+| 16 | None |
+| 17 | Tiny Text, Answer Swap |
+| 18 | Answer Railroading |
+| 19 | Tiny Text |
+| 20 | None |
 | 21 | Answer Swap |
+| 22 | Moving Text |
+| 23 | Moving Text |
+| 24 | Hover Text |
+| 25 | Hover Text, Answer Railroading |
+| 26 | None |
+| 27 | Hover Text |
+| 28 | None |
+| 29 | None |
+| 30 | None |
+| 31 | Answer Railroading |
+| 32 | None |
 | 33 | Answer Swap |
+| 34 | Moving Text |
 | 35 | Answer Swap |
+| 36 | None |
+| 37 | Moving Text |
+| 38 | Moving Text |
+| 39 | Moving Text |
 | 40 | Answer Swap |
-| 44 | Answer Swap, Tiny Text |
+| 41 | None |
+| 42 | None | 
+| 43 | Answer Railroading, Hover Heading |
+| 44 | Tiny Text, Answer Swap |
+| 45 | Answer Railroading |
+| 46 | None |
+| 47 | None |
 | 48 | Answer Swap |
+| 49 | Answer Railroading |
 | 50 | Answer Swap, Tiny Text |
-| 59 | Answer Swap |
+| 51 | None |
+| 52 | Moving Text |
+| 53 | Moving Text |
+| 54 | None |
+| 55 | None |
+| 56 | Moving Text |
+| 57 | None |
+| 58 | Hover Heading | 
+| 59 | Answer Swap | 
+| 60 | Moving Text |
+| 61 | None |
+| 62 | Answer Railroading, Tiny Text |
+| 63 | None |
+| 64 | Answer Railroading |
+| 65 | None |
+| 66 | None |
 | 67 | Answer Swap |
-| 77 | Answer Swap, Tiny Text |
+| 68 | None |
+| 69 | Moving Text |
+| 70 | None |
+| 71 | Answer Railroading |
+| 72 | Answer Railroading |
+| 73 | None |
+| 74 | Hover Heading |
+| 75 | Hover Heading |
+| 76 | Hover Heading | 
+| 77 | Answer Swap, Tiny Text | 
+| 78 | None |
 | 79 | Answer Swap |
-| 91 | Answer Swap |
-| 94 | Answer Swap, Tiny Text |
-| 5  | Unselectable |
-| 18 | Unselectable |
-| 25 | Unselectable |
-| 27 | Unselectable, Hover Heading | 
-| 31 | Unselectable |
-| 43 | Unselectable, Hover Heading |
-| 45 | Unselectable |
-| 49 | Unselectable |
-| 58 | Unselectable |
-| 62 | Unselectable, Tiny Text |
-| 64 | Unselectable |
-| 71 | Unselectable |
-| 76 | Unselectable |
-| 82 | Unselectable, Tiny Text |
-| 98 | Unselectable |
-| 101 | Unselectable |
-| 104 | Unselectable, Tiny Text |
+| 80 | Moving Text |
+| 81 | None |
+| 82 | Answer Railroading |
+| 83 | Hover Heading |
+| 84 | Moving Text |
+| 85 | None |
+| 86 | None |
+| 87 | Hover Heading |
+| 88 | None |
+| 89 | Moving Text |
+| 90 | None |
+| 91 | None |
+| 92 | Moving Text |
+| 93 | Hover Heading |
+| 94 | Tiny Text | 
+| 95 | Moving Text | 
+| 96 | None |
+| 97 | None |
+| 98 | Answer Railroading |
+| 99 | None |
+| 100 | Moving Text |
+| 101 | Answer Railroading |
+| 102 | None |
 | 103 | Tiny Text |
-| 12 | Tiny Text |
-| 19 | Tiny Text | 
+| 104 | Answer Railroading, Tiny Text |
+| 105 | None |
