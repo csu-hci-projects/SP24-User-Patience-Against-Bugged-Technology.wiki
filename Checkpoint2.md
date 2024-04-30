@@ -1,1 +1,1 @@
-Insert
+Our group opted out of the optional Checkpoint 2 submission. 
