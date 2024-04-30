@@ -11,6 +11,5 @@
 * [Survey Question Bank](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank)
 * [Bugged Questions](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Bugged_Questions)
 * [CSV Data Collection](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/CSV_Data)
-#### Code References 
+#### Additional Code Assistance 
 * [CS Department Websites](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/CS_Apps)
-* [CSS and PHP References](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/CSS-and-PHP)
