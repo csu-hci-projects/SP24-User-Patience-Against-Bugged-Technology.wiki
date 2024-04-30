@@ -7,6 +7,7 @@
 * [Checkpoint 2](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Checkpoint2)
 * [Final Paper](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Final)
 * [Videos](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Videos)
+* [Team Member Contributions](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Contributions)
 #### Design 
 * [Survey Question Bank](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Question_Bank)
 * [Bugged Question Guide](https://github.com/csu-hci-projects/SP24-User-Patience-Against-Bugged-Technology/wiki/Bugged_Questions)
